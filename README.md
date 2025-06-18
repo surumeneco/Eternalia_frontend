@@ -1,1 +1,0 @@
-# Eternalia_frontend

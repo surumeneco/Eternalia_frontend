@@ -1,0 +1,14 @@
+<template>
+  <div>
+    <!-- TODO: 未作成 -->
+    Footer
+  </div>
+</template>
+
+<script setup lang="ts">
+// 未作成
+</script>
+
+<style scoped lang="scss">
+/* 未作成 */
+</style>
