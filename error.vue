@@ -2,6 +2,7 @@
   <div data-bs-theme="dark">
     <NuxtLayout>
       <!-- TODO: 未作成 -->
+      ERROR PAGE
     </NuxtLayout>
   </div>
 </template>

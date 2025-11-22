@@ -1,23 +1,27 @@
 <template>
-  <div>
-    <!-- TODO: 未作成 -->
+  <div class="d-flex flex-column vh-100">
     <AppHeader />
-    <div>
-      <AppContentsContainer>
+
+    <AppContentsContainer>
+      <Col column="auto">
         <AppSideMenu />
-        <AppContents>
-          <slot />
-        </AppContents>
-      </AppContentsContainer>
+      </Col>
+
+      <Col column="auto">
+        <slot />
+      </Col>
+    </AppContentsContainer>
+
+    <div class="mt-auto">
       <AppFooter />
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
-// 未作成
+// no scripts
 </script>
 
 <style scoped lang="scss">
-/* 未作成 */
+// no styles
 </style>

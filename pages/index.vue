@@ -4,8 +4,12 @@
 
 <template>
   <div>
-    <!-- TODO: 未作成 -->
-    index
+    <AppMainContents title="ホーム" :pages="[]" :path="[]">
+      <CommonCardButton text="ストーリー" to="/stories" />
+      <CommonCardButton text="設定集" to="/tips" />
+      <CommonCardButton text="辞書" to="/dictionaries" />
+      <CommonCardButton text="管理" to="/manages" />
+    </AppMainContents>
   </div>
 </template>
 

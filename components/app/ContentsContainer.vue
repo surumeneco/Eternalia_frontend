@@ -1,8 +1,8 @@
 <template>
-  <div>
-    <!-- TODO: 未作成 -->
-    <slot />
-    ContentsContainer
+  <div class="contents-container">
+    <Row justify="center">
+      <slot />
+    </Row>
   </div>
 </template>
 
@@ -11,5 +11,10 @@
 </script>
 
 <style scoped lang="scss">
-/* 未作成 */
+@use "sass:map";
+
+.contents-container {
+  margin: map.get($eternalia-margin, "page") !important;
+  padding: map.get($eternalia-padding, "page") !important;
+}
 </style>

@@ -68,6 +68,73 @@ $eternalia-pallet: (
     ),
   ),
 
+  "grass": (
+    "origin": #00ff55,
+    "dark": (
+      "10": #000c04,
+      "20": #001908,
+      "30": #00260c,
+      "40": #003311,
+      "50": #003f15,
+      "60": #004c19,
+      "70": #00591d,
+      "80": #006622,
+      "90": #007226,
+      "100": #007f2a,
+      "110": #008c2e,
+      "120": #009933,
+      "130": #00a537,
+      "140": #00b23b,
+      "150": #00bf3f,
+      "160": #00cc44,
+      "170": #00d848,
+      "180": #00e54c,
+      "190": #00f250,
+    ),
+    "moss": (
+      "10": #0c0c0c,
+      "20": #161917,
+      "30": #202622,
+      "40": #28332c,
+      "50": #2f3f35,
+      "60": #354c3d,
+      "70": #3a5944,
+      "80": #3d664a,
+      "90": #3f7250,
+      "100": #3f7f55,
+      "110": #3f8c58,
+      "120": #3d995b,
+      "130": #3aa55d,
+      "140": #35b25f,
+      "150": #2fbf5f,
+      "160": #28cc5f,
+      "170": #20d85d,
+      "180": #16e55b,
+      "190": #0cf258,
+    ),
+    "light": (
+      "10": #0cff5d,
+      "20": #19ff66,
+      "30": #26ff6e,
+      "40": #32ff77,
+      "50": #3fff7f,
+      "60": #4cff88,
+      "70": #59ff90,
+      "80": #66ff99,
+      "90": #72ffa1,
+      "100": #7fffaa,
+      "110": #8cffb2,
+      "120": #99ffbb,
+      "130": #a5ffc3,
+      "140": #b2ffcc,
+      "150": #bfffd4,
+      "160": #ccffdd,
+      "170": #d8ffe5,
+      "180": #e5ffee,
+      "190": #f2fff6,
+    ),
+  ),
+
   "flame": (
     "origin": #ff0054,
     "dark": (
@@ -359,52 +426,4 @@ $eternalia-pallet: (
     "190": #f2f2f2,
     "light": #ffffff,
   ),
-);
-
-$eternalia-color: (
-  "concept": (
-    "main": map.get($eternalia-pallet, "sky", "origin"),
-  ),
-  "background": (
-    "base": map.get($eternalia-pallet, "void", "30"),
-    "bold": map.get($eternalia-pallet, "void", "20"),
-    "soft": map.get($eternalia-pallet, "void", "40"),
-    "focus": map.get($eternalia-pallet, "flow", "moss", "40"),
-    "active": map.get($eternalia-pallet, "flow", "dark", "50"),
-    "input": map.get($eternalia-pallet, "void", "50"),
-    "input-focus": map.get($eternalia-pallet, "flow", "moss", "50"),
-    "error": map.get($eternalia-pallet, "flame", "moss", "50"),
-  ),
-  "text": (
-    "base": map.get($eternalia-pallet, "void", "180"),
-    "focus": map.get($eternalia-pallet, "flow", "moss", "150"),
-    "input": map.get($eternalia-pallet, "void", "190"),
-    "note": map.get($eternalia-pallet, "void", "140"),
-    "link": map.get($eternalia-pallet, "flow", "dark", "180"),
-    "link-visited": map.get($eternalia-pallet, "flow", "dark", "150"),
-    "link-focus": map.get($eternalia-pallet, "flow", "light", "100"),
-  ),
-  "border": (
-    "base": map.get($eternalia-pallet, "void", "80"),
-    "bold": map.get($eternalia-pallet, "void", "60"),
-    "soft": map.get($eternalia-pallet, "void", "100"),
-    "focus": map.get($eternalia-pallet, "flow", "moss", "100"),
-  ),
-);
-
-$eternalia-font: (
-  "size": (
-    "xs": 12px,
-    "s": 14px,
-    "m": 16px,
-    "l": 20px,
-    "xl": 24px,
-    "xxl": 28px,
-  ),
-);
-
-$eternalia-radius: (
-  "panel": 8px,
-  "input": 4px,
-  "button": 0px,
 );

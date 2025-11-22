@@ -4,7 +4,9 @@
 
 <template>
   <div>
-    <!-- TODO: 未作成 -->
+    <AppMainContents title="辞書" :pages="['辞書']" :path="['dictionaries']">
+      <!-- TODO: 未作成 -->
+    </AppMainContents>
   </div>
 </template>
 

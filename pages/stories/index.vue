@@ -4,7 +4,9 @@
 
 <template>
   <div>
-    <!-- TODO: 未作成 -->
+    <AppMainContents title="ストーリー" :pages="['ストーリー']" :path="['stories']">
+      <!-- TODO: 未作成 -->
+    </AppMainContents>
   </div>
 </template>
 

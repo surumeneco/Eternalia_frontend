@@ -1,8 +1,6 @@
 <template>
-  <div>
-    <!-- TODO: 未作成 -->
+  <div class="contents-box background-panel">
     <slot />
-    Contents
   </div>
 </template>
 
@@ -11,5 +9,8 @@
 </script>
 
 <style scoped lang="scss">
-/* 未作成 */
+@use "sass:map";
+
+// .contents-box {
+// }
 </style>
